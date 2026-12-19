@@ -5,6 +5,10 @@ Todos los cambios relevantes del proyecto se registran aquí, citando su identif
 ## 2026-12-19
 
 ### Añadido
+- DEC-010: primera versión en español, preparada para añadir idiomas mediante ficheros de traducción (respuesta a Q-009).
+- Registrada la pregunta Q-010 (alcance de la primera versión) como Pendiente.
+
+### Añadido
 - DEC-009: validación personal primero en Android y después en iPhone (respuesta a Q-008).
 - Criterio propuesto en ARCHITECTURE: tecnología que permita iOS sin reescribir (pendiente de aprobación en Fase 4).
 - Registrada la pregunta Q-009 (idiomas) como Pendiente.

@@ -12,10 +12,15 @@ Aplicación móvil para digitalizar, organizar y consultar los objetos del hogar
 - **Etapa 3:** iOS solo si el producto tiene éxito.
 - **Dispositivos de validación (DEC-009):** primero Android y después iPhone.
 
+## Idiomas (DEC-010)
+- Primera versión solo en español.
+- Preparada para añadir idiomas después: cada texto con un identificador y un fichero de traducción por idioma, que se carga según el idioma elegido por el usuario.
+
 ## Por definir
 - Nombre comercial: Pendiente
 - Público objetivo: Pendiente
-- Países de lanzamiento e idiomas: Pendiente
+- Países de lanzamiento: Pendiente
+- Alcance de la primera versión: Pendiente (Q-010)
 - Propuesta de valor y diferenciación: Pendiente
 - Modelo de negocio: Pendiente
 - Investigación de aplicaciones similares: Pendiente

@@ -6,10 +6,10 @@ _Última actualización: 2026-12-19_
 **Fase 1 · Descubrimiento** (en curso)
 
 ## Última tarea completada
-Respuesta a Q-008: dispositivos de validación (DEC-009).
+Respuesta a Q-009: idiomas (DEC-010).
 
 ## Última decisión aprobada
-DEC-009 · Validación personal primero en Android y después en iPhone.
+DEC-010 · Primera versión en español, preparada para añadir idiomas con ficheros de traducción.
 
 ## Accesos comprobados
 
@@ -20,13 +20,13 @@ DEC-009 · Validación personal primero en Android y después en iPhone.
 | Canva | Conectado | Lectura de la cuenta verificada (sin diseños por ahora). La creación de diseños se comprobará en la Fase 3. |
 
 ## Preguntas pendientes
-- Q-009 · ¿En qué idiomas estará la app?
+- Q-010 · ¿Alcance de la primera versión: inventario y Vestidor juntos, o uno primero?
 
 ## Bloqueos
 Ninguno.
 
 ## Próximo paso
-Obtener la respuesta a Q-009 y continuar la entrevista de descubrimiento.
+Obtener la respuesta a Q-010 y continuar la entrevista de descubrimiento.
 
 ## Estado de las aprobaciones
 

@@ -14,4 +14,6 @@
 ## Criterios propuestos (no aprobados)
 - **Propuesto:** la tecnología elegida debe permitir publicar en iOS sin reescribir la app, ya que la validación será en Android y después en iPhone (DEC-008, DEC-009). Se someterá a aprobación en la Fase 4.
 
+- **Requisito derivado de DEC-010 (aprobado):** todos los textos de la interfaz se gestionarán por identificador en ficheros de traducción, uno por idioma. Formato y tecnología pendientes de la Fase 4.
+
 Criterios de comparación: coste inicial y recurrente, dificultad, mantenimiento, escalabilidad, rendimiento, seguridad, dependencia de proveedores, licencias, compatibilidad y migración futura.

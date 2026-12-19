@@ -12,7 +12,8 @@ Registro de preguntas planteadas al propietario del producto. Formato: `Q-xxx`.
 | Q-006 | ¿Creo ya la estructura documental en el repositorio? | Sí, tal cual (opción A). | DEC-006 | Respondida |
 | Q-007 | ¿La app será de uso personal, familiar o comercial? | Comercial (opción C): primero uso propio; si funciona, venta en Android; iOS si tiene éxito. | DEC-008 | Respondida |
 | Q-008 | ¿Qué teléfono usa Carlos para la validación personal? | Android primero y después iPhone (tiene ambos). | DEC-009 | Respondida |
-| Q-009 | ¿En qué idiomas estará la app? | — | — | Pendiente |
+| Q-009 | ¿En qué idiomas estará la app? | Español, con posibilidad de añadir idiomas mediante un fichero por idioma con textos por identificador. | DEC-010 | Respondida |
+| Q-010 | ¿Cuál es el alcance de la primera versión: inventario y Vestidor juntos, o uno primero? | — | — | Pendiente |
 
 ## Preguntas abiertas
-- Q-009 · Idiomas de la app.
+- Q-010 · Alcance de la primera versión (inventario y Vestidor juntos, o uno primero).

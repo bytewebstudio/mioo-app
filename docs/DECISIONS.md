@@ -13,6 +13,7 @@ Registro de decisiones aprobadas por el propietario del producto. Formato: `DEC-
 | DEC-007 | Cerrar la Fase 0 (Preparación) y pasar a la Fase 1 (Descubrimiento). | — | Aprobado | 2026-12-19 |
 | DEC-008 | Producto comercial, validado primero por Carlos en uso propio. Si funciona, se venderá en Android; iOS solo si tiene éxito. | Q-007 | Aprobado | 2026-12-19 |
 | DEC-009 | Carlos dispone de Android e iPhone: la validación personal se hará primero en Android y después en iPhone. | Q-008 | Aprobado | 2026-12-19 |
+| DEC-010 | Primera versión solo en español, preparada para añadir idiomas después mediante ficheros de traducción. | Q-009 | Aprobado | 2026-12-19 |
 
 ## Detalle y consecuencias
 
@@ -27,6 +28,9 @@ Riesgo aceptado: no hay revisión previa antes de que un cambio llegue a `main`.
 
 ### DEC-008 · Uso y estrategia de lanzamiento
 Etapas: 1) uso propio de Carlos para validar el producto; 2) si funciona y le convence, venta en Android; 3) iOS solo si tiene éxito comercial. La validación personal se hará primero en Android y después en iPhone (DEC-009).
+
+### DEC-010 · Idiomas
+Cada texto de la app tendrá un identificador. Habrá un fichero por idioma con las traducciones de esos identificadores, y la app cargará el fichero del idioma que elija el usuario. El formato y la tecnología no se eligen hasta la Fase 4.
 
 ### DEC-005 · Política de aprobación
 La organización del código se decidirá en la Fase 4, porque depende de la tecnología.
