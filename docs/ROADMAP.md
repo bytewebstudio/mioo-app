@@ -15,4 +15,6 @@
 | 8 · Mantenimiento y evolución | Monitorización, errores, costes, mejoras y actualizaciones | Pendiente |
 
 ## Versiones del producto
-> Pendiente. El alcance de la primera versión y de las posteriores se definirá en la Fase 2. La definición del producto completo no equivale al alcance de la primera versión.
+> Primera versión: **solo el Vestidor** (DEC-011). El inventario del hogar y otras funciones quedan para el futuro, sin aprobar ni planificar.
+>
+> Pendiente. El detalle del alcance de la primera versión y de las posteriores se definirá en la Fase 2. La definición del producto completo no equivale al alcance de la primera versión.

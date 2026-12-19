@@ -6,10 +6,10 @@ _Última actualización: 2026-12-19_
 **Fase 1 · Descubrimiento** (en curso)
 
 ## Última tarea completada
-Respuesta a Q-009: idiomas (DEC-010).
+Respuesta a Q-010: alcance de la primera versión (DEC-011).
 
 ## Última decisión aprobada
-DEC-010 · Primera versión en español, preparada para añadir idiomas con ficheros de traducción.
+DEC-011 · La primera versión se centra solo en el Vestidor.
 
 ## Accesos comprobados
 
@@ -20,13 +20,13 @@ DEC-010 · Primera versión en español, preparada para añadir idiomas con fich
 | Canva | Conectado | Lectura de la cuenta verificada (sin diseños por ahora). La creación de diseños se comprobará en la Fase 3. |
 
 ## Preguntas pendientes
-- Q-010 · ¿Alcance de la primera versión: inventario y Vestidor juntos, o uno primero?
+- Q-011 · ¿Cómo se añaden las prendas al Vestidor: foto manual, reconocimiento por IA o ambas?
 
 ## Bloqueos
 Ninguno.
 
 ## Próximo paso
-Obtener la respuesta a Q-010 y continuar la entrevista de descubrimiento.
+Obtener la respuesta a Q-011 y continuar la entrevista de descubrimiento.
 
 ## Estado de las aprobaciones
 

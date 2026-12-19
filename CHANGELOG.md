@@ -5,6 +5,10 @@ Todos los cambios relevantes del proyecto se registran aquí, citando su identif
 ## 2026-12-19
 
 ### Añadido
+- DEC-011: la primera versión se centra solo en el Vestidor (respuesta a Q-010).
+- Registrada la pregunta Q-011 (cómo se añaden las prendas) como Pendiente.
+
+### Añadido
 - DEC-010: primera versión en español, preparada para añadir idiomas mediante ficheros de traducción (respuesta a Q-009).
 - Registrada la pregunta Q-010 (alcance de la primera versión) como Pendiente.
 
