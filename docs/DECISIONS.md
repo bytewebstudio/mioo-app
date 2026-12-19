@@ -1,0 +1,26 @@
+# Decisiones
+
+Registro de decisiones aprobadas por el propietario del producto. Formato: `DEC-xxx`.
+
+| ID | Decisión | Pregunta | Estado | Fecha |
+|---|---|---|---|---|
+| DEC-001 | Usar `bytewebstudio/mioo-app` como repositorio central y fuente de verdad. | Q-001 | Aprobado | 2026-12-19 |
+| DEC-002 | Sin licencia: todos los derechos reservados. No se añade archivo LICENSE. | Q-002 | Aprobado | 2026-12-19 |
+| DEC-003 | Repositorio público durante el desarrollo (cambio realizado por Carlos). | Q-003 | Aprobado | 2026-12-19 |
+| DEC-004 | Solo rama `main`, con commits directos y sin pull requests. | Q-004 | Aprobado | 2026-12-19 |
+| DEC-005 | Carlos aprueba el contenido en el chat; después se sube directamente a `main` y se le pasa el enlace al commit. | Q-005 | Aprobado | 2026-12-19 |
+| DEC-006 | Crear la estructura documental del brief en el repositorio. | Q-006 | Aprobado | 2026-12-19 |
+
+## Detalle y consecuencias
+
+### DEC-002 · Sin licencia
+Que el repositorio sea público no concede permisos de uso, copia ni distribución a terceros.
+
+### DEC-003 · Repositorio público
+Consecuencias: cualquiera puede ver el código, la documentación y los planes. Nunca se suben secretos, datos personales ni fotografías reales. Permite usar la protección de ramas de GitHub sin coste.
+
+### DEC-004 · Solo `main`, sin pull requests
+Riesgo aceptado: no hay revisión previa antes de que un cambio llegue a `main`. Mitigación: cada commit cita su identificador (REQ, DEC o TASK) y se anota en el CHANGELOG, para poder localizar y revertir cualquier cambio.
+
+### DEC-005 · Política de aprobación
+La organización del código se decidirá en la Fase 4, porque depende de la tecnología.
