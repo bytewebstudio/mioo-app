@@ -14,7 +14,8 @@ Registro de preguntas planteadas al propietario del producto. Formato: `Q-xxx`.
 | Q-008 | ¿Qué teléfono usa Carlos para la validación personal? | Android primero y después iPhone (tiene ambos). | DEC-009 | Respondida |
 | Q-009 | ¿En qué idiomas estará la app? | Español, con posibilidad de añadir idiomas mediante un fichero por idioma con textos por identificador. | DEC-010 | Respondida |
 | Q-010 | ¿Cuál es el alcance de la primera versión: inventario y Vestidor juntos, o uno primero? | Primero el Vestidor; el inventario en el futuro. | DEC-011 | Respondida |
-| Q-011 | ¿Cómo se añaden las prendas al Vestidor: foto manual, foto con reconocimiento automático por IA o ambas? | — | — | Pendiente |
+| Q-011 | ¿Cómo se añaden las prendas al Vestidor: foto manual, foto con reconocimiento automático por IA o ambas? | Foto y datos a mano (opción A); IA en el futuro si tiene éxito. | DEC-012 | Respondida |
+| Q-012 | ¿Dónde se guardan los datos y las fotos: solo en el móvil, en la nube con cuenta, o en el móvil con copia en la nube opcional? | — | — | Pendiente |
 
 ## Preguntas abiertas
-- Q-011 · Cómo se añaden las prendas al Vestidor (foto manual, reconocimiento por IA o ambas).
+- Q-012 · Dónde se guardan los datos y las fotos (móvil, nube con cuenta, o móvil con copia opcional en la nube).

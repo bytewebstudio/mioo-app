@@ -6,10 +6,10 @@ _Última actualización: 2026-12-19_
 **Fase 1 · Descubrimiento** (en curso)
 
 ## Última tarea completada
-Respuesta a Q-010: alcance de la primera versión (DEC-011).
+Respuesta a Q-011: alta de prendas (DEC-012).
 
 ## Última decisión aprobada
-DEC-011 · La primera versión se centra solo en el Vestidor.
+DEC-012 · En la primera versión las prendas se añaden con foto y datos a mano, sin IA.
 
 ## Accesos comprobados
 
@@ -20,13 +20,13 @@ DEC-011 · La primera versión se centra solo en el Vestidor.
 | Canva | Conectado | Lectura de la cuenta verificada (sin diseños por ahora). La creación de diseños se comprobará en la Fase 3. |
 
 ## Preguntas pendientes
-- Q-011 · ¿Cómo se añaden las prendas al Vestidor: foto manual, reconocimiento por IA o ambas?
+- Q-012 · ¿Dónde se guardan los datos y las fotos: móvil, nube con cuenta, o móvil con copia opcional en la nube?
 
 ## Bloqueos
 Ninguno.
 
 ## Próximo paso
-Obtener la respuesta a Q-011 y continuar la entrevista de descubrimiento.
+Obtener la respuesta a Q-012 y continuar la entrevista de descubrimiento.
 
 ## Estado de las aprobaciones
 

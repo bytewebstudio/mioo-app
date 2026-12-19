@@ -16,6 +16,10 @@ Aplicación móvil para digitalizar, organizar y consultar los objetos del hogar
 - **Solo el Vestidor.** Es la funcionalidad que previsiblemente venderá más.
 - El inventario del hogar y otras funciones quedan para el futuro, sin aprobar ni planificar.
 
+## Alta de prendas (DEC-012)
+- Primera versión: foto y datos introducidos a mano, sin IA.
+- Futuro (no aprobado): añadir IA si la app tiene éxito.
+
 ## Idiomas (DEC-010)
 - Primera versión solo en español.
 - Preparada para añadir idiomas después: cada texto con un identificador y un fichero de traducción por idioma, que se carga según el idioma elegido por el usuario.

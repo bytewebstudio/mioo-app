@@ -5,6 +5,10 @@ Todos los cambios relevantes del proyecto se registran aquí, citando su identif
 ## 2026-12-19
 
 ### Añadido
+- DEC-012: en la primera versión las prendas se añaden con foto y datos a mano, sin IA (respuesta a Q-011).
+- Registrada la pregunta Q-012 (dónde se guardan datos y fotos) como Pendiente.
+
+### Añadido
 - DEC-011: la primera versión se centra solo en el Vestidor (respuesta a Q-010).
 - Registrada la pregunta Q-011 (cómo se añaden las prendas) como Pendiente.
 

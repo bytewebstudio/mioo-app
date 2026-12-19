@@ -15,6 +15,7 @@ Registro de decisiones aprobadas por el propietario del producto. Formato: `DEC-
 | DEC-009 | Carlos dispone de Android e iPhone: la validación personal se hará primero en Android y después en iPhone. | Q-008 | Aprobado | 2026-12-19 |
 | DEC-010 | Primera versión solo en español, preparada para añadir idiomas después mediante ficheros de traducción. | Q-009 | Aprobado | 2026-12-19 |
 | DEC-011 | La primera versión se centra solo en el Vestidor. El inventario del hogar y otras funciones quedan para el futuro, sin aprobar ni planificar. | Q-010 | Aprobado | 2026-12-19 |
+| DEC-012 | En la primera versión las prendas se añaden con foto y datos introducidos a mano, sin IA. | Q-011 | Aprobado | 2026-12-19 |
 
 ## Detalle y consecuencias
 
@@ -35,6 +36,9 @@ Cada texto de la app tendrá un identificador. Habrá un fichero por idioma con 
 
 ### DEC-011 · Alcance de la primera versión
 Motivo indicado por Carlos: el Vestidor es lo que previsiblemente venderá más. El inventario del hogar y el resto de funciones no forman parte de la primera versión y no están aprobados ni planificados; podrán valorarse en el futuro.
+
+### DEC-012 · Alta de prendas sin IA
+Si la app tiene éxito, se podrá añadir IA más adelante. Es una mejora futura, todavía **no aprobada**. Conviene que la arquitectura no cierre esa puerta.
 
 ### DEC-005 · Política de aprobación
 La organización del código se decidirá en la Fase 4, porque depende de la tecnología.
