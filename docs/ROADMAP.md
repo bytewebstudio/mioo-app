@@ -4,8 +4,8 @@
 
 | Fase | Contenido | Estado |
 |---|---|---|
-| 0 · Preparación | Accesos a GitHub y Canva, herramientas, repositorio, organización documental | En curso |
-| 1 · Descubrimiento | Entrevista, objetivos, público objetivo, aplicaciones similares, funcionalidades, oportunidades y riesgos | Pendiente |
+| 0 · Preparación | Accesos a GitHub y Canva, herramientas, repositorio, organización documental | Cerrada (DEC-007) |
+| 1 · Descubrimiento | Entrevista, objetivos, público objetivo, aplicaciones similares, funcionalidades, oportunidades y riesgos | En curso |
 | 2 · Especificación funcional | Requisitos, historias de usuario, flujos, reglas de negocio, casos excepcionales, criterios de aceptación, primera versión y roadmap | Pendiente |
 | 3 · Diseño UX/UI | Identidad visual, wireframes, diseños en Canva, prototipos, revisión y aprobación | Pendiente |
 | 4 · Arquitectura técnica | Comparativa tecnológica, arquitectura, base de datos, integraciones, seguridad, infraestructura, costes y plan | Pendiente |

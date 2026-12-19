@@ -6,7 +6,7 @@ Repositorio central y fuente de verdad del proyecto de **aplicación móvil de i
 
 ## Estado actual
 
-- **Fase:** 0 · Preparación
+- **Fase:** 1 · Descubrimiento
 - Consulta el estado detallado en [docs/PROJECT_STATUS.md](docs/PROJECT_STATUS.md).
 
 ## Concepto

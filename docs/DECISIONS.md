@@ -10,6 +10,7 @@ Registro de decisiones aprobadas por el propietario del producto. Formato: `DEC-
 | DEC-004 | Solo rama `main`, con commits directos y sin pull requests. | Q-004 | Aprobado | 2026-12-19 |
 | DEC-005 | Carlos aprueba el contenido en el chat; después se sube directamente a `main` y se le pasa el enlace al commit. | Q-005 | Aprobado | 2026-12-19 |
 | DEC-006 | Crear la estructura documental del brief en el repositorio. | Q-006 | Aprobado | 2026-12-19 |
+| DEC-007 | Cerrar la Fase 0 (Preparación) y pasar a la Fase 1 (Descubrimiento). | — | Aprobado | 2026-12-19 |
 
 ## Detalle y consecuencias
 

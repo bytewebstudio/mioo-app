@@ -3,13 +3,13 @@
 _Última actualización: 2026-12-19_
 
 ## Fase actual
-**Fase 0 · Preparación** (en curso)
+**Fase 1 · Descubrimiento** (en curso)
 
 ## Última tarea completada
-Creación de la estructura documental del repositorio (DEC-006).
+Cierre de la Fase 0 · Preparación (DEC-007).
 
 ## Última decisión aprobada
-DEC-006 · Crear la estructura documental en el repositorio.
+DEC-007 · Cerrar la Fase 0 y pasar a la Fase 1 (Descubrimiento).
 
 ## Accesos comprobados
 
@@ -20,20 +20,20 @@ DEC-006 · Crear la estructura documental en el repositorio.
 | Canva | Conectado | Lectura de la cuenta verificada (sin diseños por ahora). La creación de diseños se comprobará en la Fase 3. |
 
 ## Preguntas pendientes
-Ninguna abierta.
+- Q-007 · ¿La app será de uso personal, familiar o comercial?
 
 ## Bloqueos
 Ninguno.
 
 ## Próximo paso
-Cerrar la Fase 0 con su resumen y pedir autorización expresa para iniciar la Fase 1 (Descubrimiento).
+Obtener la respuesta a Q-007 y continuar la entrevista de descubrimiento.
 
 ## Estado de las aprobaciones
 
 | Fase | Estado |
 |---|---|
-| 0 · Preparación | En curso |
-| 1 · Descubrimiento | Pendiente |
+| 0 · Preparación | Cerrada (DEC-007) |
+| 1 · Descubrimiento | En curso |
 | 2 · Especificación funcional | Pendiente |
 | 3 · Diseño UX/UI | Pendiente |
 | 4 · Arquitectura técnica | Pendiente |
