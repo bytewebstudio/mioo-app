@@ -11,7 +11,8 @@ Registro de preguntas planteadas al propietario del producto. Formato: `Q-xxx`.
 | Q-005 | ¿Cómo apruebas los cambios antes de subirlos? | Aprobación en el chat, subida directa y enlace al commit (opción A). | DEC-005 | Respondida |
 | Q-006 | ¿Creo ya la estructura documental en el repositorio? | Sí, tal cual (opción A). | DEC-006 | Respondida |
 | Q-007 | ¿La app será de uso personal, familiar o comercial? | Comercial (opción C): primero uso propio; si funciona, venta en Android; iOS si tiene éxito. | DEC-008 | Respondida |
-| Q-008 | ¿Qué teléfono usa Carlos para la validación personal? | — | — | Pendiente |
+| Q-008 | ¿Qué teléfono usa Carlos para la validación personal? | Android primero y después iPhone (tiene ambos). | DEC-009 | Respondida |
+| Q-009 | ¿En qué idiomas estará la app? | — | — | Pendiente |
 
 ## Preguntas abiertas
-- Q-008 · Teléfono que usará Carlos para la validación personal (afecta a la plataforma de la primera versión).
+- Q-009 · Idiomas de la app.

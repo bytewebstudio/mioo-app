@@ -5,6 +5,11 @@ Todos los cambios relevantes del proyecto se registran aquí, citando su identif
 ## 2026-12-19
 
 ### Añadido
+- DEC-009: validación personal primero en Android y después en iPhone (respuesta a Q-008).
+- Criterio propuesto en ARCHITECTURE: tecnología que permita iOS sin reescribir (pendiente de aprobación en Fase 4).
+- Registrada la pregunta Q-009 (idiomas) como Pendiente.
+
+### Añadido
 - DEC-008: producto comercial validado primero en uso propio; después Android; iOS si tiene éxito (respuesta a Q-007).
 - Registrada la pregunta Q-008 (teléfono para la validación personal) como Pendiente.
 

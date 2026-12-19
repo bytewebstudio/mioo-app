@@ -12,6 +12,7 @@ Registro de decisiones aprobadas por el propietario del producto. Formato: `DEC-
 | DEC-006 | Crear la estructura documental del brief en el repositorio. | Q-006 | Aprobado | 2026-12-19 |
 | DEC-007 | Cerrar la Fase 0 (Preparación) y pasar a la Fase 1 (Descubrimiento). | — | Aprobado | 2026-12-19 |
 | DEC-008 | Producto comercial, validado primero por Carlos en uso propio. Si funciona, se venderá en Android; iOS solo si tiene éxito. | Q-007 | Aprobado | 2026-12-19 |
+| DEC-009 | Carlos dispone de Android e iPhone: la validación personal se hará primero en Android y después en iPhone. | Q-008 | Aprobado | 2026-12-19 |
 
 ## Detalle y consecuencias
 
@@ -25,7 +26,7 @@ Consecuencias: cualquiera puede ver el código, la documentación y los planes. 
 Riesgo aceptado: no hay revisión previa antes de que un cambio llegue a `main`. Mitigación: cada commit cita su identificador (REQ, DEC o TASK) y se anota en el CHANGELOG, para poder localizar y revertir cualquier cambio.
 
 ### DEC-008 · Uso y estrategia de lanzamiento
-Etapas: 1) uso propio de Carlos para validar el producto; 2) si funciona y le convence, venta en Android; 3) iOS solo si tiene éxito comercial. La plataforma de la primera versión depende de Q-008.
+Etapas: 1) uso propio de Carlos para validar el producto; 2) si funciona y le convence, venta en Android; 3) iOS solo si tiene éxito comercial. La validación personal se hará primero en Android y después en iPhone (DEC-009).
 
 ### DEC-005 · Política de aprobación
 La organización del código se decidirá en la Fase 4, porque depende de la tecnología.

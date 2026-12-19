@@ -6,10 +6,10 @@ _Última actualización: 2026-12-19_
 **Fase 1 · Descubrimiento** (en curso)
 
 ## Última tarea completada
-Respuesta a Q-007: uso y estrategia de lanzamiento (DEC-008).
+Respuesta a Q-008: dispositivos de validación (DEC-009).
 
 ## Última decisión aprobada
-DEC-008 · Producto comercial validado primero en uso propio; después Android; iOS si tiene éxito.
+DEC-009 · Validación personal primero en Android y después en iPhone.
 
 ## Accesos comprobados
 
@@ -20,13 +20,13 @@ DEC-008 · Producto comercial validado primero en uso propio; después Android; 
 | Canva | Conectado | Lectura de la cuenta verificada (sin diseños por ahora). La creación de diseños se comprobará en la Fase 3. |
 
 ## Preguntas pendientes
-- Q-008 · ¿Qué teléfono usa Carlos para la validación personal?
+- Q-009 · ¿En qué idiomas estará la app?
 
 ## Bloqueos
 Ninguno.
 
 ## Próximo paso
-Obtener la respuesta a Q-008 y continuar la entrevista de descubrimiento.
+Obtener la respuesta a Q-009 y continuar la entrevista de descubrimiento.
 
 ## Estado de las aprobaciones
 

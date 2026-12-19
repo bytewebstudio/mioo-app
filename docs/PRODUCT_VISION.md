@@ -10,12 +10,12 @@ Aplicación móvil para digitalizar, organizar y consultar los objetos del hogar
 - **Etapa 1:** uso propio de Carlos para validar que funciona y le convence.
 - **Etapa 2:** si se valida, venta en Android.
 - **Etapa 3:** iOS solo si el producto tiene éxito.
+- **Dispositivos de validación (DEC-009):** primero Android y después iPhone.
 
 ## Por definir
 - Nombre comercial: Pendiente
 - Público objetivo: Pendiente
 - Países de lanzamiento e idiomas: Pendiente
-- Plataforma de la primera versión: Pendiente (Q-008)
 - Propuesta de valor y diferenciación: Pendiente
 - Modelo de negocio: Pendiente
 - Investigación de aplicaciones similares: Pendiente

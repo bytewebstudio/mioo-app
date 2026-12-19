@@ -11,4 +11,7 @@
 - Arquitectura funcional y de datos compartida entre Inventario y Vestidor.
 - Organización del código (aplazada desde Q-005).
 
+## Criterios propuestos (no aprobados)
+- **Propuesto:** la tecnología elegida debe permitir publicar en iOS sin reescribir la app, ya que la validación será en Android y después en iPhone (DEC-008, DEC-009). Se someterá a aprobación en la Fase 4.
+
 Criterios de comparación: coste inicial y recurrente, dificultad, mantenimiento, escalabilidad, rendimiento, seguridad, dependencia de proveedores, licencias, compatibilidad y migración futura.
