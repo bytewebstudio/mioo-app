@@ -6,10 +6,10 @@ _Última actualización: 2026-12-19_
 **Fase 1 · Descubrimiento** (en curso)
 
 ## Última tarea completada
-Cierre de la Fase 0 · Preparación (DEC-007).
+Respuesta a Q-007: uso y estrategia de lanzamiento (DEC-008).
 
 ## Última decisión aprobada
-DEC-007 · Cerrar la Fase 0 y pasar a la Fase 1 (Descubrimiento).
+DEC-008 · Producto comercial validado primero en uso propio; después Android; iOS si tiene éxito.
 
 ## Accesos comprobados
 
@@ -20,13 +20,13 @@ DEC-007 · Cerrar la Fase 0 y pasar a la Fase 1 (Descubrimiento).
 | Canva | Conectado | Lectura de la cuenta verificada (sin diseños por ahora). La creación de diseños se comprobará en la Fase 3. |
 
 ## Preguntas pendientes
-- Q-007 · ¿La app será de uso personal, familiar o comercial?
+- Q-008 · ¿Qué teléfono usa Carlos para la validación personal?
 
 ## Bloqueos
 Ninguno.
 
 ## Próximo paso
-Obtener la respuesta a Q-007 y continuar la entrevista de descubrimiento.
+Obtener la respuesta a Q-008 y continuar la entrevista de descubrimiento.
 
 ## Estado de las aprobaciones
 
